@@ -1,0 +1,52 @@
+# Halo AI - Intelligence Layer Model Registry Configuration
+
+provider:
+  default: "ollama_cloud"
+  base_url: "https://ollama.com"
+  timeout_seconds: 240
+  max_retries: 3
+
+models:
+  primary:
+    model: "ollama/gpt-oss:120b-cloud"
+    provider: "ollama_cloud"
+
+  planner:
+    model: "ollama/gpt-oss:120b-cloud"
+    provider: "ollama_cloud"
+
+  coding:
+    model: "ollama/gpt-oss:120b-cloud"
+    provider: "ollama_cloud"
+
+  reviewer:
+    model: "ollama/gpt-oss:120b-cloud"
+    provider: "ollama_cloud"
+
+  summary:
+    model: "ollama/gpt-oss:120b-cloud"
+    provider: "ollama_cloud"
+
+  analyzer:
+    model: "ollama/gpt-oss:120b-cloud"
+    provider: "ollama_cloud"
+
+  decision:
+    model: "ollama/gpt-oss:120b-cloud"
+    provider: "ollama_cloud"
+
+  technology:
+    model: "ollama/gpt-oss:120b-cloud"
+    provider: "ollama_cloud"
+
+  blueprint:
+    model: "ollama/gpt-oss:120b-cloud"
+    provider: "ollama_cloud"
+
+  reflection:
+    model: "ollama/gpt-oss:120b-cloud"
+    provider: "ollama_cloud"
+
+  memory:
+    model: "ollama/gpt-oss:120b-cloud"
+    provider: "ollama_cloud"

@@ -1,0 +1,81 @@
+[
+  {
+    "project_id": "proj-sample-001",
+    "name": "AI Interview Assistant",
+    "domain": "AI / HR Tech",
+    "description": "Platform for conducting automated candidate screening interviews with real-time feedback.",
+    "goal": {
+      "name": "AI Interview Assistant",
+      "domain": "AI / HR Tech",
+      "description": "Platform for conducting automated candidate screening interviews with real-time feedback.",
+      "target_users": [
+        "Technical Recruiters",
+        "Job Candidates"
+      ],
+      "expected_scale": "High (50k DAU)",
+      "latency_sla": "Sub-50ms",
+      "security_requirements": [
+        "SOC2 Type II",
+        "GDPR Compliance"
+      ],
+      "deployment_preference": "Cloud-Native Kubernetes",
+      "offline_support": false
+    },
+    "status": "BLUEPRINT_GENERATED",
+    "current_stage": "complete",
+    "completion_percentage": 100.0,
+    "created_at": "2026-07-28T15:25:43.855756+00:00",
+    "updated_at": "2026-07-28T15:25:43.855756+00:00",
+    "current_iteration_number": 1,
+    "iterations": [
+      {
+        "iteration_id": "iter-sample-001",
+        "iteration_number": 1,
+        "run_id": "run-sample-001",
+        "prompt_idea": "Build an AI Interview Assistant for automated candidate screening.",
+        "status": "complete",
+        "total_duration_seconds": 14.2,
+        "created_at": "2026-07-28T15:25:43.855756+00:00",
+        "artifacts": {},
+        "summary": "Full 7-stage architectural synthesis completed with 3 ADRs, 3 TDRs, and 1 Blueprint."
+      }
+    ],
+    "reflection_status": "Completed",
+    "reflection_score": 0.94,
+    "memory_status": "Ingested",
+    "artifacts_count": 6
+  },
+  {
+    "project_id": "a5af7e5e-2b24-4877-bb0e-2aabf1a0bea6",
+    "name": "PromptShield-Q",
+    "domain": "AI / HR Tech",
+    "description": "User Interface (Browser Side): A browser extension (draggable assistant panel) interacts directly with web pages where users type prompts. It intercepts text, displays risk alerts, and shows the safety outcome (Allow, Warn, Block, or Sanitize).\n\nFast Pre-processing Pipeline: Before reaching deep security layers, the input goes through quick, lightweight checks (like regular expressions, unicode filters, and leak detectors) alongside embedding generation and feature reduction to clean and prepare data efficiently.\n\nCore Backend (Docker Container Network):\n\nAPI Gateway: Manages traffic, authenticates requests, enforces rate limits, and orchestrates security evaluations.\n\nQuantum Machine Learning Service: Runs advanced inference (using quantum kernel methods) to detect complex security risks in prompts.\n\nTraining & Storage Services: Handles background model training, persistent storage for artifacts/logs, and Redis caching for quick decision lookups.\n\nProject Abstract\nPromptShield-Q is a security platform designed to safeguard Large Language Model (LLM) interactions in real time. Deployed as an intuitive browser assistant, the system intercepts user prompts directly within web interfaces to detect potential risks, data leaks, and malicious intent before content is submitted.\n\nThe system operates on a dual-layer security approach: it first applies rapid local filtering to block obvious patterns, followed by an advanced backend powered by quantum-enhanced machine learning to evaluate complex threats. Managed via a modular, containerized architecture, PromptShield-Q seamlessly processes requests, caches decisions for ultra-low latency, and delivers clear safety feedback\u2014categorizing prompt actions as Allow, Warn, Block, or Sanitize\u2014without disrupting the user experience.",
+    "goal": {
+      "name": "PromptShield-Q",
+      "domain": "AI / HR Tech",
+      "description": "User Interface (Browser Side): A browser extension (draggable assistant panel) interacts directly with web pages where users type prompts. It intercepts text, displays risk alerts, and shows the safety outcome (Allow, Warn, Block, or Sanitize).\n\nFast Pre-processing Pipeline: Before reaching deep security layers, the input goes through quick, lightweight checks (like regular expressions, unicode filters, and leak detectors) alongside embedding generation and feature reduction to clean and prepare data efficiently.\n\nCore Backend (Docker Container Network):\n\nAPI Gateway: Manages traffic, authenticates requests, enforces rate limits, and orchestrates security evaluations.\n\nQuantum Machine Learning Service: Runs advanced inference (using quantum kernel methods) to detect complex security risks in prompts.\n\nTraining & Storage Services: Handles background model training, persistent storage for artifacts/logs, and Redis caching for quick decision lookups.\n\nProject Abstract\nPromptShield-Q is a security platform designed to safeguard Large Language Model (LLM) interactions in real time. Deployed as an intuitive browser assistant, the system intercepts user prompts directly within web interfaces to detect potential risks, data leaks, and malicious intent before content is submitted.\n\nThe system operates on a dual-layer security approach: it first applies rapid local filtering to block obvious patterns, followed by an advanced backend powered by quantum-enhanced machine learning to evaluate complex threats. Managed via a modular, containerized architecture, PromptShield-Q seamlessly processes requests, caches decisions for ultra-low latency, and delivers clear safety feedback\u2014categorizing prompt actions as Allow, Warn, Block, or Sanitize\u2014without disrupting the user experience.",
+      "target_users": [
+        "General Users"
+      ],
+      "expected_scale": "Moderate (10k - 50k DAU)",
+      "latency_sla": "Sub-100ms (Standard Web)",
+      "security_requirements": [
+        "SOC2 Type II",
+        "OAuth 2.0 / OIDC"
+      ],
+      "deployment_preference": "Cloud-Native Kubernetes",
+      "offline_support": false
+    },
+    "status": "IDEATION",
+    "current_stage": "analyze",
+    "completion_percentage": 10.0,
+    "created_at": "2026-07-28T15:39:28.246328+00:00",
+    "updated_at": "2026-07-28T15:39:28.246328+00:00",
+    "current_iteration_number": 1,
+    "iterations": [],
+    "reflection_status": "Pending",
+    "reflection_score": null,
+    "memory_status": "Pending",
+    "artifacts_count": 0
+  }
+]

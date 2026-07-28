@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-umbra: #14110F;
+  --color-penumbra: #1E1A17;
+  --color-gold: #E8B769;
+  --color-corona: #A9C4D1;
+  --color-parchment: #F0EAE1;
+  --color-ash: #8C8377;
+  --font-family-sans: 'Inter', system-ui, sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+body {
+  background-color: #14110F;
+  color: #F0EAE1;
+  min-height: 100vh;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* ── Scrollbars ── */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.18); }
+
+/* ── Focus ring ── */
+*:focus-visible {
+  outline: 1.5px solid rgba(232,183,105,0.6);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ── Text selection ── */
+::selection {
+  background-color: rgba(232, 183, 105, 0.18);
+  color: #F0EAE1;
+}
+
+/* ── Utilities ── */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
