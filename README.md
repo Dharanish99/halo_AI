@@ -1,5 +1,7 @@
 # Halo AI — AI Project Architect
 
+[**Placement and demo guide**](docs/PLACEMENT_GUIDE.md)
+
 [![Python Version](https://img.shields.io/badge/python-3.12%2B-blue.svg)](https://www.python.org/)
 [![Framework](https://img.shields.io/badge/framework-FastAPI%20%7C%20Typer%20%7C%20Rich-green.svg)](https://fastapi.tiangolo.com/)
 [![LLM Integration](https://img.shields.io/badge/LLM-LiteLLM%20%7C%20Ollama%20Cloud-orange.svg)](https://litellm.ai/)
